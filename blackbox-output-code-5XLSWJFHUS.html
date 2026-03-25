@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - QuickSell</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body data-theme="light">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-exchange-alt"></i>
+                <span>QuickSell</span>
+            </div>
+            <div class="nav-search">
+                <input type="text" id="searchInput" placeholder="Search bikes, cars, mobiles...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-links">
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                <a href="post.html"><i class="fas fa-plus"></i> Post Ad</a>
+                <a href="dashboard.html"><i class="fas fa-user"></i> Dashboard</a>
+                <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="nav-hamburger" id="navHamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="product-details-container">
+            <a href="index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+            <div class="product-details" id="productDetails">
+                <!-- Product details loaded by JavaScript -->
+                <div class="no-product">
+                    <i class="fas fa-search"></i>
+                    <h3>No product selected</h3>
+                    <p>Go back to home page to browse products</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 QuickSell. Buy & Sell Second Hand Products.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            initThemeToggle();
+            initMobileMenu();
+            loadProductDetails();
+        });
+    </script>
+</body>
+</html>

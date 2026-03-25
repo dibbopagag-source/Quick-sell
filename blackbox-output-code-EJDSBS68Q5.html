@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - QuickSell</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body data-theme="light">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-exchange-alt"></i>
+                <span>QuickSell</span>
+            </div>
+            <div class="nav-search">
+                <input type="text" id="searchInput" placeholder="Search your ads...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-links">
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                <a href="post.html"><i class="fas fa-plus"></i> Post Ad</a>
+                <a href="dashboard.html" class="active"><i class="fas fa-user"></i> Dashboard</a>
+                <a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="nav-hamburger" id="navHamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="dashboard-header">
+            <h2><i class="fas fa-user"></i> Your Ads</h2>
+            <a href="post.html" class="btn-primary">
+                <i class="fas fa-plus"></i> Post New Ad
+            </a>
+        </div>
+        <div class="user-ads-grid" id="userAdsGrid">
+            <!-- User ads loaded by JavaScript -->
+            <div class="no-ads">
+                <i class="fas fa-inbox"></i>
+                <h3>No ads posted yet</h3>
+                <p>Post your first ad to get started!</p>
+                <a href="post.html" class="btn-primary">Post Ad Now</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 QuickSell. Buy & Sell Second Hand Products.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            initThemeToggle();
+            initMobileMenu();
+            loadUserAds();
+        });
+    </script>
+</body>
+</html>
